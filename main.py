@@ -8,9 +8,9 @@ would write about its caretaker, in the plant's own voice — to
 import os
 
 ENTRY = (
-    "Annual review: he waters me like a rumor, parks me in the dark, "
-    "then acts shocked when I drop a leaf. Verdict: alive, barely \u2014 "
-    "and frankly, I am carrying this relationship."
+    "Performance review: he waters me like a rumor, parks me in the dark, "
+    "then acts betrayed when I drop a leaf. Verdict: alive, barely \u2014 "
+    "and frankly, I'm the only one growing in this relationship."
 )
 
 
